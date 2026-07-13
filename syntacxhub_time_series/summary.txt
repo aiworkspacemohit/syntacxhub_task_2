@@ -1,0 +1,37 @@
+
+SUPERSTORE SALES ANALYSIS
+
+-----------------------------------
+
+Total Sales:
+7,835,128.00
+
+Highest Sales Month:
+2014-11
+
+Highest Monthly Sales:
+348,457.00
+
+Highest Quarter:
+Q4
+
+Highest Category:
+Office Supplies
+
+Category-wise Sales
+
+category
+Furniture          2406605.0
+Office Supplies    2790258.0
+Technology         2638265.0
+Name: sales, dtype: float64
+
+-----------------------------------
+
+Observations
+
+1. Sales show fluctuations over time with clear seasonal patterns.
+2. Monthly aggregation helps identify the strongest sales months.
+3. Quarterly analysis highlights overall business performance during each quarter.
+4. The category bar chart reveals which product category generates the highest revenue.
+5. The pie chart shows each category's percentage contribution to the total sales.
